@@ -26,7 +26,7 @@ export default function Home() {
             <p>{p.tagline}</p>
             <p className="actions">
               <a className="btn" href={shown.length ? "#projects" : "#experience"}>{shown.length ? "View projects" : "View experience"}</a>
-              <a className="btn" href="#contact">Hire me</a>
+              <a className="btn" href="#contact">Hire</a>
             </p>
             <Links />
           </div>
